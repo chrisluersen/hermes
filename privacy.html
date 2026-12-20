@@ -5,18 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hermes — Privacy Policy</title>
 <style>
-  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; max-width: 760px; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.65; color: #1c1c1e; }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; max-width: 760px; margin: 3rem auto; padding: 0 1.25rem; line-height: 1.65; color: #1c1c1e; overflow-wrap: break-word; }
   h1 { font-size: 1.9rem; margin-bottom: .25rem; }
   .sub { color: #6b6b70; margin-top: 0; }
   h2 { font-size: 1.15rem; margin-top: 2rem; }
   a { color: #0b62d6; }
+  a:focus-visible { outline: 2px solid #0b62d6; outline-offset: 2px; }
+  @media (max-width: 40rem) {
+    body { margin: 1.5rem auto; }
+    h1 { font-size: 1.5rem; }
+  }
   footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #e3e3e6; color: #6b6b70; font-size: .9rem; }
 </style>
 </head>
 <body>
 <main>
 <h1>Privacy Policy</h1>
-<p class="sub">Hermes — last updated 2026-10-12</p>
+<p class="sub">Hermes — last updated 2026-12-19</p>
 
 <p>Hermes is a personal, single-user automation assistant that runs locally on the
 owner's own computer. This policy describes how Hermes accesses, uses, stores, and
@@ -27,7 +34,7 @@ Google Account.</p>
 <p>With the owner's authorization, Hermes accesses the following Google data, and
 only for the owner's own account:</p>
 <ul>
-  <li><strong>Gmail</strong> — read messages, send messages, and read Gmail settings (filters and labels).</li>
+  <li><strong>Gmail</strong> — read, send, label, and manage messages, and read Gmail settings (filters and labels).</li>
   <li><strong>Google Calendar</strong> — read and create calendar events.</li>
   <li><strong>Google Drive</strong> — read, upload, and organize files.</li>
   <li><strong>Google Docs</strong> — read and edit documents.</li>
@@ -50,10 +57,14 @@ OAuth credentials are stored locally on the same computer and are used only to
 authenticate to Google on the owner's behalf.</p>
 
 <h2>How the data is shared</h2>
-<p>Google user data is <strong>not</strong> shared, sold, rented, or transferred to
-any third party. Hermes does not transmit Google user data to any external service,
-and no other person or system has access to it. Google user data is not used to
-train or improve any machine-learning or artificial-intelligence model.</p>
+<p>Google user data is <strong>not</strong> sold, rented, or transferred to advertisers,
+data brokers, or any other third party. It is shared with one party only: the
+AI model provider Hermes is configured to use (by default Nous Research's
+inference API) receives the relevant excerpts as model input so that Hermes can
+produce the response the owner asked for. That provider processes the request to
+generate the reply; its published policy states that this data is not used to
+train or improve models. No other person or system has access to the data, and
+Google user data is not used to train or improve any model by Hermes's operator.</p>
 
 <h2>Retention and deletion</h2>
 <p>Data is retained locally only as long as it is useful to the owner. The owner can
